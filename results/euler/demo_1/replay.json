@@ -1,0 +1,81 @@
+{
+  "versions": {
+    "orca-gym": "26.10.2",
+    "mujoco": "3.12.0",
+    "robosuite": "1.4.1"
+  },
+  "libero_revision": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "dataset_revision": "f13aa24a3da8c43c7225569f28c562979fa0e35a",
+  "backend": "euler",
+  "tasks": [
+    {
+      "native": {
+        "task": "open_the_middle_drawer_of_the_cabinet",
+        "backend": "native",
+        "episode": 1,
+        "steps": 128,
+        "initial_success": false,
+        "success": true,
+        "reward": 1.0,
+        "elapsed_sim_seconds": 6.39999999999949,
+        "action_dim": 7,
+        "camera_shapes": {
+          "agentview_image": [
+            128,
+            128,
+            3
+          ],
+          "robot0_eye_in_hand_image": [
+            128,
+            128,
+            3
+          ]
+        }
+      },
+      "orca": {
+        "task": "open_the_middle_drawer_of_the_cabinet",
+        "backend": "euler",
+        "success": null,
+        "status": "runtime_unavailable",
+        "error": "Euler \u540e\u7aef\u4e0d\u53ef\u7528\uff1aorca.euler \u672a\u5b89\u88c5\u3002\u8bf7\u786e\u8ba4\u5df2\u5b89\u88c5 orca.euler \u4e14 SimConfig.backend = SimBackend.EULER\u3002",
+        "cause": "No module named 'orca'",
+        "orca_physics_steps": 0
+      }
+    },
+    {
+      "native": {
+        "task": "put_the_bowl_on_the_plate",
+        "backend": "native",
+        "episode": 1,
+        "steps": 77,
+        "initial_success": false,
+        "success": true,
+        "reward": 1.0,
+        "elapsed_sim_seconds": 3.8499999999997705,
+        "action_dim": 7,
+        "camera_shapes": {
+          "agentview_image": [
+            128,
+            128,
+            3
+          ],
+          "robot0_eye_in_hand_image": [
+            128,
+            128,
+            3
+          ]
+        }
+      },
+      "orca": {
+        "task": "put_the_bowl_on_the_plate",
+        "backend": "euler",
+        "success": null,
+        "status": "runtime_unavailable",
+        "error": "Euler \u540e\u7aef\u4e0d\u53ef\u7528\uff1aorca.euler \u672a\u5b89\u88c5\u3002\u8bf7\u786e\u8ba4\u5df2\u5b89\u88c5 orca.euler \u4e14 SimConfig.backend = SimBackend.EULER\u3002",
+        "cause": "No module named 'orca'",
+        "orca_physics_steps": 0
+      }
+    }
+  ],
+  "passed": false
+}
