@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-13",
+  "archive": "LIBERO_OrcaGym_For_OrcaLab_20261213.zip",
+  "archive_sha256": "579ee2398a2b101dd18f0b9ecf2a57b6b6fe4e8acf91d3c94ec8c76d137f25e1",
+  "archive_bytes": 1445994344,
+  "verified_manifest_files": 612,
+  "scope": "two LIBERO-Goal pilot tasks",
+  "dataset": [
+    {
+      "task": "open_the_middle_drawer_of_the_cabinet",
+      "episodes": 50,
+      "total_control_steps": 7027,
+      "initial_states": [
+        50,
+        79
+      ],
+      "observations": [
+        "agentview_rgb",
+        "ee_ori",
+        "ee_pos",
+        "ee_states",
+        "eye_in_hand_rgb",
+        "gripper_states",
+        "joint_states"
+      ],
+      "source_file": "open_the_middle_drawer_of_the_cabinet_demo.hdf5"
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "episodes": 50,
+      "total_control_steps": 4669,
+      "initial_states": [
+        50,
+        79
+      ],
+      "observations": [
+        "agentview_rgb",
+        "ee_ori",
+        "ee_pos",
+        "ee_states",
+        "eye_in_hand_rgb",
+        "gripper_states",
+        "joint_states"
+      ],
+      "source_file": "put_the_bowl_on_the_plate_demo.hdf5"
+    }
+  ],
+  "catalog": [
+    {
+      "id": "panda",
+      "name": "Panda arm and gripper",
+      "source_body": "robot0_base",
+      "source_root_position": "-0.66 0 0.912",
+      "root_position": "0 0 0",
+      "package": "panda.zip",
+      "preview": "panda.png",
+      "resources": 63,
+      "nq": 9,
+      "nv": 9,
+      "nu": 9,
+      "mujoco_step_seconds": 0.002
+    },
+    {
+      "id": "cabinet",
+      "name": "Three-drawer cabinet",
+      "source_body": "wooden_cabinet_1_main",
+      "source_root_position": "0.0284914 -0.237016 0.905",
+      "root_position": "0 0 0",
+      "package": "cabinet.zip",
+      "preview": "cabinet.png",
+      "resources": 9,
+      "nq": 3,
+      "nv": 3,
+      "nu": 0,
+      "mujoco_step_seconds": 0.002
+    },
+    {
+      "id": "black_bowl",
+      "name": "Black bowl",
+      "source_body": "akita_black_bowl_1_main",
+      "source_root_position": "0 -0.1 0",
+      "root_position": "0 0 0",
+      "package": "black_bowl.zip",
+      "preview": "black_bowl.png",
+      "resources": 2,
+      "nq": 7,
+      "nv": 6,
+      "nu": 0,
+      "mujoco_step_seconds": 0.002
+    },
+    {
+      "id": "plate",
+      "name": "Plate",
+      "source_body": "plate_1_main",
+      "source_root_position": "0 0 0",
+      "root_position": "0 0 0",
+      "package": "plate.zip",
+      "preview": "plate.png",
+      "resources": 2,
+      "nq": 7,
+      "nv": 6,
+      "nu": 0,
+      "mujoco_step_seconds": 0.002
+    },
+    {
+      "id": "table",
+      "name": "Table",
+      "source_body": "table",
+      "source_root_position": "0 0 0.875",
+      "root_position": "0 0 0",
+      "package": "table.zip",
+      "preview": "table.png",
+      "resources": 1,
+      "nq": 0,
+      "nv": 0,
+      "nu": 0,
+      "mujoco_step_seconds": 0.002
+    },
+    {
+      "id": "stove",
+      "name": "Stove with switch",
+      "source_body": "flat_stove_1_main",
+      "source_root_position": "-0.407572 0.200863 0.905",
+      "root_position": "0 0 0",
+      "package": "stove.zip",
+      "preview": "stove.png",
+      "resources": 3,
+      "nq": 1,
+      "nv": 1,
+      "nu": 0,
+      "mujoco_step_seconds": 0.002
+    },
+    {
+      "id": "cream_cheese",
+      "name": "Cream cheese",
+      "source_body": "cream_cheese_1_main",
+      "source_root_position": "0 0 0",
+      "root_position": "0 0 0",
+      "package": "cream_cheese.zip",
+      "preview": "cream_cheese.png",
+      "resources": 2,
+      "nq": 7,
+      "nv": 6,
+      "nu": 0,
+      "mujoco_step_seconds": 0.002
+    },
+    {
+      "id": "wine_bottle",
+      "name": "Wine bottle",
+      "source_body": "wine_bottle_1_main",
+      "source_root_position": "0 0 0",
+      "root_position": "0 0 0",
+      "package": "wine_bottle.zip",
+      "preview": "wine_bottle.png",
+      "resources": 5,
+      "nq": 7,
+      "nv": 6,
+      "nu": 0,
+      "mujoco_step_seconds": 0.002
+    },
+    {
+      "id": "wine_rack",
+      "name": "Wine rack",
+      "source_body": "wine_rack_1_main",
+      "source_root_position": "-0.257887 -0.269749 0.92",
+      "root_position": "0 0 0",
+      "package": "wine_rack.zip",
+      "preview": "wine_rack.png",
+      "resources": 5,
+      "nq": 0,
+      "nv": 0,
+      "nu": 0,
+      "mujoco_step_seconds": 0.002
+    }
+  ],
+  "acceptance": [
+    {
+      "platform": "Windows x64",
+      "clean_extraction": true,
+      "supplied_python": "3.11.15",
+      "installation": "bundled wheels only",
+      "package_hashes_verified": true,
+      "dependency_check": "passed",
+      "backend": "core-mujoco",
+      "episode": 1,
+      "tasks": [
+        {
+          "task": "open_the_middle_drawer_of_the_cabinet",
+          "success": true,
+          "control_steps": 128,
+          "physics_steps": 3200,
+          "camera_shapes": {
+            "agentview_image": [
+              128,
+              128,
+              3
+            ],
+            "robot0_eye_in_hand_image": [
+              128,
+              128,
+              3
+            ]
+          },
+          "max_abs_qpos_error": 0.0
+        },
+        {
+          "task": "put_the_bowl_on_the_plate",
+          "success": true,
+          "control_steps": 77,
+          "physics_steps": 1925,
+          "camera_shapes": {
+            "agentview_image": [
+              128,
+              128,
+              3
+            ],
+            "robot0_eye_in_hand_image": [
+              128,
+              128,
+              3
+            ]
+          },
+          "max_abs_qpos_error": 0.0
+        }
+      ]
+    },
+    {
+      "platform": "Ubuntu 24.04.3 LTS x86_64 under WSL2",
+      "clean_extraction": true,
+      "supplied_python": "3.11.15",
+      "installation": "bundled wheels only",
+      "package_hashes_verified": true,
+      "dependency_check": "passed",
+      "backend": "core-mujoco",
+      "episode": 1,
+      "tasks": [
+        {
+          "task": "open_the_middle_drawer_of_the_cabinet",
+          "success": true,
+          "control_steps": 128,
+          "physics_steps": 3200,
+          "camera_shapes": {
+            "agentview_image": [
+              128,
+              128,
+              3
+            ],
+            "robot0_eye_in_hand_image": [
+              128,
+              128,
+              3
+            ]
+          },
+          "max_abs_qpos_error": 0.0
+        },
+        {
+          "task": "put_the_bowl_on_the_plate",
+          "success": true,
+          "control_steps": 77,
+          "physics_steps": 1925,
+          "camera_shapes": {
+            "agentview_image": [
+              128,
+              128,
+              3
+            ],
+            "robot0_eye_in_hand_image": [
+              128,
+              128,
+              3
+            ]
+          },
+          "max_abs_qpos_error": 0.0
+        }
+      ]
+    }
+  ],
+  "external_status": {
+    "euler_gpu": "vendor runtime unavailable; zero confirmed solver steps",
+    "orcalab_catalog": "not uploaded or validated in the online catalog"
+  }
+}
