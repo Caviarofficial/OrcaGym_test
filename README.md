@@ -6,10 +6,16 @@
 | --- | --- | --- |
 | 初始试点 | 两个 LIBERO-Goal 任务的示范逐步回放和 MJCF 资产导出 | [试点运行](#从源码运行) · [资产交付](ASSET_HANDOFF.md) |
 | 第二阶段 | 候选评测移除了对外部 robosuite 包的运行时依赖，使用 OrcaGym 随包控制器和 MuJoCo CPU。四套件 40 项任务各跑 2 个种子 | [接入方案](第二阶段接入方案.md) · [复现命令](stage2/README.md) · [双种子记录](stage2/四套件双种子记录.md) |
-| 第三阶段 | 80 条 CPU 回归、两个 OrcaLab 原生场景试点，以及无需 Euler SDK 的双相机离线快照核对 | [接入方案](第三阶段接入.md) · [实施与复现](stage3/README.md) · [交付审计](results/stage3/delivery-audit.json) · [第 5–7 点验收](results/stage3/chapter3-audit.json) |
+| 第三阶段 | 80 条 CPU 回归、两个 OrcaLab 原生场景的在线 Panda 控制与判分、Linux 虚拟显示器下的双相机原始取帧 | [接入方案](第三阶段接入.md) · [实施与复现](stage3/README.md) · [交付审计](results/stage3/delivery-audit.json) · [第 5–7 点验收](results/stage3/chapter3-audit.json) |
 | RoboCasa365 | 原版 OpenDrawer 用零动作完成一次仿真步，记录动作和观测接口 | [单步冒烟结果](results/robocasa/open-drawer-smoke.json) |
 
-正式 LIBERO 评测仍使用 MuJoCo，Euler 原生步进与原生双相机闭环待验收。第二阶段 CPU 为 34/80，第三阶段首次 CPU 回归为 33/80，两次有 79/80 条试次结局一致。统计和逐试次结果见 [第二阶段覆盖报告](results/stage2/standard-coverage.json)与[第三阶段 CPU 回归](results/stage3/cpu-regression.json)。原始轨迹、数据集、权重、安装包和完整资产包保存在外置资源盘。
+## 第三阶段最新结果
+
+- **步进与覆盖**。抽屉和碗盘试点均验证了 CPU 单步 0.002 秒和每次控制 25 个子步。四套件 40 项任务各用 2 个种子完成 CPU 回归。第三阶段首次回归为 33/80，与第二阶段的 34/80 有 79 条试次结局一致。 [CPU 回归](results/stage3/cpu-regression.json) · [80 条试次覆盖](results/stage3/chapter3-trial-coverage.json)
+- **在线控制与判分**。两个 OrcaLab 试点接通了 9 个 Panda 执行器，完成 750 次单步请求后的力矩和状态核对。修正布局的 42 组静态接触和判分均与参考一致。四条在线固定动作示范中，最新对照仍有一条抽屉漏判和一条碗盘误判。 [在线控制与示范验收](results/stage3/chapter3-audit.json)
+- **原始双相机**。两个试点均在 Linux Xvfb 下取得单步请求后的桌面与腕部原图，各 8 对、256 × 256 RGB。取帧前后可读回相同的运行时状态，图像仍缺少渲染端提供的物理子步确认。 [双相机复现记录](stage3/README.md#碗盘双相机的跨运行复验)
+
+**正式评测当前使用 MuJoCo。** Euler 实际步进、在线示范结果对齐和正式双相机同步仍待验收。原始图像、轨迹、数据集、权重、安装包和完整资产包保存在外置资源盘。
 
 ## LIBERO-Goal 初始试点
 
