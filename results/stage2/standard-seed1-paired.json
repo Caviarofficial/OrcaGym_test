@@ -1,0 +1,1242 @@
+[
+  {
+    "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": 29,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+    "trials": 1,
+    "reference_success": 1,
+    "candidate_success": 1,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": true,
+        "candidate_success": true,
+        "reference_steps": 84,
+        "candidate_steps": 84,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+    "trials": 1,
+    "reference_success": 1,
+    "candidate_success": 1,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": true,
+        "candidate_success": true,
+        "reference_steps": 136,
+        "candidate_steps": 136,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": 72,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+    "trials": 1,
+    "reference_success": 1,
+    "candidate_success": 1,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": true,
+        "candidate_success": true,
+        "reference_steps": 106,
+        "candidate_steps": 106,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": 495,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+    "trials": 1,
+    "reference_success": 1,
+    "candidate_success": 1,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": true,
+        "candidate_success": true,
+        "reference_steps": 94,
+        "candidate_steps": 94,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+    "trials": 1,
+    "reference_success": 1,
+    "candidate_success": 1,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": true,
+        "candidate_success": true,
+        "reference_steps": 138,
+        "candidate_steps": 138,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_ketchup_and_place_it_in_the_basket",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_butter_and_place_it_in_the_basket",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_milk_and_place_it_in_the_basket",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "open_the_middle_drawer_of_the_cabinet",
+    "trials": 1,
+    "reference_success": 1,
+    "candidate_success": 1,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": true,
+        "candidate_success": true,
+        "reference_steps": 135,
+        "candidate_steps": 135,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "put_the_bowl_on_the_stove",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": 126,
+          "actions": 120,
+          "input_frame_sha256": 1,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+    "trials": 1,
+    "reference_success": 1,
+    "candidate_success": 1,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": true,
+        "candidate_success": true,
+        "reference_steps": 104,
+        "candidate_steps": 104,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": 7,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "open_the_top_drawer_and_put_the_bowl_inside",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "put_the_bowl_on_top_of_the_cabinet",
+    "trials": 1,
+    "reference_success": 1,
+    "candidate_success": 1,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": true,
+        "candidate_success": true,
+        "reference_steps": 95,
+        "candidate_steps": 95,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": 6,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "push_the_plate_to_the_front_of_the_stove",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "put_the_cream_cheese_in_the_bowl",
+    "trials": 1,
+    "reference_success": 1,
+    "candidate_success": 1,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": true,
+        "candidate_success": true,
+        "reference_steps": 91,
+        "candidate_steps": 91,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "turn_on_the_stove",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": 76,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "put_the_bowl_on_the_plate",
+    "trials": 1,
+    "reference_success": 1,
+    "candidate_success": 1,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": true,
+        "candidate_success": true,
+        "reference_steps": 75,
+        "candidate_steps": 75,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "put_the_wine_bottle_on_the_rack",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": 106,
+          "actions": 100,
+          "input_frame_sha256": 100,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": 11,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+    "trials": 1,
+    "reference_success": 1,
+    "candidate_success": 1,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": true,
+        "candidate_success": true,
+        "reference_steps": 244,
+        "candidate_steps": 244,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": 71,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+    "trials": 1,
+    "reference_success": 1,
+    "candidate_success": 1,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": true,
+        "candidate_success": true,
+        "reference_steps": 148,
+        "candidate_steps": 148,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+    "trials": 1,
+    "reference_success": 0,
+    "candidate_success": 0,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": false,
+        "candidate_success": false,
+        "reference_steps": 600,
+        "candidate_steps": 600,
+        "first_difference": {
+          "states": null,
+          "actions": null,
+          "input_frame_sha256": null,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+    "trials": 1,
+    "reference_success": 1,
+    "candidate_success": 1,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": true,
+        "candidate_success": true,
+        "reference_steps": 588,
+        "candidate_steps": 588,
+        "first_difference": {
+          "states": 396,
+          "actions": 390,
+          "input_frame_sha256": 69,
+          "dones": null
+        }
+      }
+    ]
+  },
+  {
+    "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+    "trials": 1,
+    "reference_success": 1,
+    "candidate_success": 1,
+    "improved": 0,
+    "regressed": 0,
+    "paired_delta": 0.0,
+    "bootstrap_95_ci": [
+      0.0,
+      0.0
+    ],
+    "discordance_95_upper": 0.7301340512159458,
+    "details": [
+      {
+        "trial": 0,
+        "initial_index": 1,
+        "policy_seed": 1,
+        "reference_success": true,
+        "candidate_success": true,
+        "reference_steps": 241,
+        "candidate_steps": 241,
+        "first_difference": {
+          "states": 246,
+          "actions": 240,
+          "input_frame_sha256": 223,
+          "dones": null
+        }
+      }
+    ]
+  }
+]

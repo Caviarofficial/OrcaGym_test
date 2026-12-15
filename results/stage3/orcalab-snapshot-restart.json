@@ -1,0 +1,303 @@
+{
+  "capture_run_id": "cb9467cecee3445490a6b1573249c371",
+  "reset_from": "orcalab-snapshot-first.json",
+  "marker_qpos_addresses": [
+    46,
+    53
+  ],
+  "raw_size": 384,
+  "crop_margin": 64,
+  "guard_centers": [
+    [
+      350,
+      82
+    ],
+    [
+      350,
+      154
+    ],
+    [
+      350,
+      226
+    ],
+    [
+      350,
+      298
+    ],
+    [
+      350,
+      118
+    ],
+    [
+      350,
+      190
+    ],
+    [
+      350,
+      262
+    ],
+    [
+      350,
+      334
+    ]
+  ],
+  "samples": [
+    {
+      "requested_step": 6300,
+      "witness_slot": 4,
+      "guard_scores": {
+        "agentview": [
+          0.0,
+          0.0023148148148148147,
+          0.0,
+          0.0,
+          10.193672839506172,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "robot0_eye_in_hand": [
+          0.6512345679012346,
+          1.7608024691358024,
+          0.17592592592592593,
+          0.6003086419753086,
+          6.99537037037037,
+          0.7199074074074074,
+          0.06481481481481481,
+          0.30632716049382713
+        ]
+      },
+      "snapshot_without_witness_sha256": "76fe0f62564f5398d577c617a5e401819b73ecc90dffa2767d6589d1f0394096",
+      "snapshot_with_witness_sha256": "fd1a9f4d84a24733ced9d8535e04adbf7749c7bdee0f5d3433ef877de1b7e722",
+      "native_png_sha256": {
+        "agentview": "2c660c4c865e18c9e267248b584e5204e82e8a3ca7d3e5ce95b2824d28fcc8eb",
+        "robot0_eye_in_hand": "3a9bb3407595db010a63521b21e6be7ead3ea44b5cbba760f7958417e7c68660"
+      },
+      "pose_translation_error_m": {
+        "agentview": 0.0,
+        "robot0_eye_in_hand": 0.0
+      },
+      "crop_changed_pixels": {
+        "agentview": 1823,
+        "robot0_eye_in_hand": 1573
+      },
+      "crop_marker_mean_delta": {
+        "agentview": 0.24319966634114584,
+        "robot0_eye_in_hand": 0.23575846354166666
+      },
+      "crop_native_256_mean_delta": {
+        "agentview": 1.8704477945963542,
+        "robot0_eye_in_hand": 2.5664571126302085
+      },
+      "elapsed_s": 0.6328804080003465,
+      "verified": true
+    },
+    {
+      "requested_step": 6301,
+      "witness_slot": 5,
+      "guard_scores": {
+        "agentview": [
+          0.0,
+          0.035493827160493825,
+          0.1712962962962963,
+          0.0,
+          0.0,
+          20.911265432098766,
+          0.0,
+          0.0
+        ],
+        "robot0_eye_in_hand": [
+          0.0,
+          0.3533950617283951,
+          1.224537037037037,
+          0.28703703703703703,
+          0.0,
+          7.2515432098765435,
+          0.14429012345679013,
+          0.5424382716049383
+        ]
+      },
+      "snapshot_without_witness_sha256": "3a3c4b7bf89df35871753d35174dfebd5cd64c37badec41429e827a8c2361a6e",
+      "snapshot_with_witness_sha256": "26802792db7abb4fe2cfadf90b354c7c26c4800a87c363dc2fd9d5bbf7f5d63f",
+      "native_png_sha256": {
+        "agentview": "496b53d1ea5eec6475b07451af49eddd7a37fd1465847a9c4ed0c2391cd0c9ca",
+        "robot0_eye_in_hand": "678a2decf2b38b2d6f2cce02b93e3eaacbd954f229aaa55e0de7fb1c47ee364b"
+      },
+      "pose_translation_error_m": {
+        "agentview": 0.0,
+        "robot0_eye_in_hand": 0.0
+      },
+      "crop_changed_pixels": {
+        "agentview": 1694,
+        "robot0_eye_in_hand": 1641
+      },
+      "crop_marker_mean_delta": {
+        "agentview": 0.2629292805989583,
+        "robot0_eye_in_hand": 0.24162801106770834
+      },
+      "crop_native_256_mean_delta": {
+        "agentview": 1.8078969319661458,
+        "robot0_eye_in_hand": 2.2153472900390625
+      },
+      "elapsed_s": 0.6352690719977545,
+      "verified": true
+    },
+    {
+      "requested_step": 6302,
+      "witness_slot": 6,
+      "guard_scores": {
+        "agentview": [
+          0.0,
+          0.0,
+          0.15200617283950618,
+          0.0,
+          0.0,
+          0.0,
+          26.34182098765432,
+          0.0
+        ],
+        "robot0_eye_in_hand": [
+          0.0,
+          0.0,
+          0.3533950617283951,
+          0.8796296296296297,
+          0.0,
+          0.0,
+          10.640432098765432,
+          0.3958333333333333
+        ]
+      },
+      "snapshot_without_witness_sha256": "3a3c4b7bf89df35871753d35174dfebd5cd64c37badec41429e827a8c2361a6e",
+      "snapshot_with_witness_sha256": "2140bc8beecebca66f1f5d20dc71d1614ce3c2b35849a43db1732a7f636e23af",
+      "native_png_sha256": {
+        "agentview": "8271279c10355a5469de3ce35bdee328509cc004a2b95d00fe84a72b36662ad3",
+        "robot0_eye_in_hand": "f5b04c1b317ffd83cac768222cb288841aa29ef5bb7414cc414987fca4beab49"
+      },
+      "pose_translation_error_m": {
+        "agentview": 0.0,
+        "robot0_eye_in_hand": 0.0
+      },
+      "crop_changed_pixels": {
+        "agentview": 1414,
+        "robot0_eye_in_hand": 1699
+      },
+      "crop_marker_mean_delta": {
+        "agentview": 0.218475341796875,
+        "robot0_eye_in_hand": 0.22124735514322916
+      },
+      "crop_native_256_mean_delta": {
+        "agentview": 1.7464955647786458,
+        "robot0_eye_in_hand": 2.2074076334635415
+      },
+      "elapsed_s": 0.6211052059989015,
+      "verified": true
+    },
+    {
+      "requested_step": 6303,
+      "witness_slot": 7,
+      "guard_scores": {
+        "agentview": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          27.522376543209877
+        ],
+        "robot0_eye_in_hand": [
+          0.36882716049382713,
+          1.2029320987654322,
+          0.12731481481481483,
+          1.3572530864197532,
+          0.16203703703703703,
+          0.8425925925925926,
+          0.13117283950617284,
+          9.772376543209877
+        ]
+      },
+      "snapshot_without_witness_sha256": "76fe0f62564f5398d577c617a5e401819b73ecc90dffa2767d6589d1f0394096",
+      "snapshot_with_witness_sha256": "728e5c770adabab7b26aae63e3ae9aec6fd76f5522394e77792095c61e383a4e",
+      "native_png_sha256": {
+        "agentview": "19c5e9d68a1e53d4b310e80b2e4dc32eff839ca05b22f88c00c705cda5009507",
+        "robot0_eye_in_hand": "b8422ee03b98315f32ed3db49b2dd095fc6952c7faf6061c5de454d8b0002575"
+      },
+      "pose_translation_error_m": {
+        "agentview": 0.0,
+        "robot0_eye_in_hand": 0.0
+      },
+      "crop_changed_pixels": {
+        "agentview": 1455,
+        "robot0_eye_in_hand": 1480
+      },
+      "crop_marker_mean_delta": {
+        "agentview": 0.24586995442708334,
+        "robot0_eye_in_hand": 0.22037760416666666
+      },
+      "crop_native_256_mean_delta": {
+        "agentview": 1.8646647135416667,
+        "robot0_eye_in_hand": 2.5607198079427085
+      },
+      "elapsed_s": 0.6256394699994416,
+      "verified": true
+    }
+  ],
+  "stale_single_camera_rejections": [
+    {
+      "stale_slot": 4,
+      "expected_slot": 7,
+      "role": "agentview"
+    },
+    {
+      "stale_slot": 4,
+      "expected_slot": 7,
+      "role": "robot0_eye_in_hand"
+    },
+    {
+      "stale_slot": 5,
+      "expected_slot": 6,
+      "role": "agentview"
+    },
+    {
+      "stale_slot": 5,
+      "expected_slot": 6,
+      "role": "robot0_eye_in_hand"
+    }
+  ],
+  "previous_run_rejections": [
+    {
+      "reused_step": 6300,
+      "prior_run_camera": "agentview"
+    },
+    {
+      "reused_step": 6300,
+      "prior_run_camera": "robot0_eye_in_hand"
+    },
+    {
+      "reused_step": 6301,
+      "prior_run_camera": "agentview"
+    },
+    {
+      "reused_step": 6301,
+      "prior_run_camera": "robot0_eye_in_hand"
+    },
+    {
+      "reused_step": 6302,
+      "prior_run_camera": "agentview"
+    },
+    {
+      "reused_step": 6302,
+      "prior_run_camera": "robot0_eye_in_hand"
+    },
+    {
+      "reused_step": 6303,
+      "prior_run_camera": "agentview"
+    },
+    {
+      "reused_step": 6303,
+      "prior_run_camera": "robot0_eye_in_hand"
+    }
+  ],
+  "passed": true
+}

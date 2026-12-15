@@ -1,0 +1,38 @@
+{
+  "official_trials": 80,
+  "prior_trace_digests": 160,
+  "demonstration_starts": 4,
+  "cpu_trials": 80,
+  "predicate_states": 722,
+  "pilot_contacts_verified": 310,
+  "package_files": 43,
+  "native_layout_inventory": {
+    "tasks": 40,
+    "reopened_pilots": 2,
+    "source_resources": 170,
+    "total_instances": 341,
+    "verified_native_instances": 18
+  },
+  "native_capture_per_physics_substep": "external_interface_unverified",
+  "public_asset_redistribution": "source_rights_unverified",
+  "native_occlusion": {
+    "reference_pixels": 804,
+    "valid_native_pixels": 804,
+    "native_nearer_by_over_1mm": 495,
+    "reference_nearer_by_over_1mm": 804,
+    "native_median_depth_decrease_m": 0.009170591831207275,
+    "reference_median_depth_decrease_m": 0.02273660898208618
+  },
+  "control_sequences_checked": 4,
+  "rejected_camera_fault_cases": 8,
+  "orcalab_held_snapshot_witness": {
+    "layout": "open_the_middle_drawer_of_the_cabinet",
+    "held_snapshots_verified": 8,
+    "raw_pngs_verified": 16,
+    "stale_single_camera_rejections": 8,
+    "prior_run_rejections": 8,
+    "paired_h264_frames": 60,
+    "held_stream_windows": 5,
+    "native_echoed_step_ids": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "task": "OpenDrawer",
+  "seed": 0,
+  "split": "target",
+  "versions": {
+    "robocasa": "1.0.1",
+    "robosuite": "1.5.2",
+    "mujoco": "3.3.1"
+  },
+  "action_dim": 12,
+  "observation_keys": [
+    "robot0_joint_pos",
+    "robot0_joint_pos_cos",
+    "robot0_joint_pos_sin",
+    "robot0_joint_vel",
+    "robot0_joint_acc",
+    "robot0_eef_pos",
+    "robot0_eef_quat",
+    "robot0_eef_quat_site",
+    "robot0_gripper_qpos",
+    "robot0_gripper_qvel",
+    "robot0_base_pos",
+    "robot0_base_quat",
+    "robot0_base_to_eef_pos",
+    "robot0_base_to_eef_quat",
+    "robot0_base_to_eef_quat_site",
+    "robot0_agentview_left_image",
+    "robot0_agentview_right_image",
+    "robot0_eye_in_hand_image",
+    "drawer_obj_pos",
+    "drawer_obj_quat",
+    "drawer_obj_to_robot0_eef_pos",
+    "drawer_obj_to_robot0_eef_quat",
+    "distr_counter_1_pos",
+    "distr_counter_1_quat",
+    "distr_counter_1_to_robot0_eef_pos",
+    "distr_counter_1_to_robot0_eef_quat",
+    "robot0_proprio-state",
+    "object-state"
+  ],
+  "camera_shapes": {
+    "robot0_agentview_left_image": [
+      128,
+      128,
+      3
+    ],
+    "robot0_agentview_right_image": [
+      128,
+      128,
+      3
+    ],
+    "robot0_eye_in_hand_image": [
+      128,
+      128,
+      3
+    ]
+  },
+  "elapsed_sim_seconds": 0.050000000000000044,
+  "success_after_zero_action": false
+}

@@ -1,0 +1,414 @@
+{
+  "libero_revision": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "policy_seeds": [
+    0,
+    1
+  ],
+  "tasks": 40,
+  "trials": 80,
+  "reference_success": 34,
+  "candidate_success": 34,
+  "regressions": 0,
+  "improvements": 0,
+  "scenes": {
+    "named_layouts": {
+      "LIVING_ROOM_SCENE2": 2,
+      "KITCHEN_SCENE3": 1,
+      "KITCHEN_SCENE4": 1,
+      "LIVING_ROOM_SCENE5": 1,
+      "STUDY_SCENE1": 1,
+      "LIVING_ROOM_SCENE6": 1,
+      "LIVING_ROOM_SCENE1": 1,
+      "KITCHEN_SCENE8": 1,
+      "KITCHEN_SCENE6": 1
+    },
+    "problem_families": {
+      "Libero_Tabletop_Manipulation": 20,
+      "Libero_Floor_Manipulation": 10,
+      "Libero_Living_Room_Tabletop_Manipulation": 5,
+      "Libero_Kitchen_Tabletop_Manipulation": 4,
+      "Libero_Study_Tabletop_Manipulation": 1
+    },
+    "task_scene_instances": 40,
+    "distinct_scene_xml": 21
+  },
+  "predicates": {
+    "on": 24,
+    "in": 20,
+    "open": 1,
+    "turnon": 3,
+    "close": 2
+  },
+  "suites": {
+    "libero_spatial": {
+      "tasks": 10,
+      "trials": 20,
+      "reference_success": 11,
+      "candidate_success": 11,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "libero_object": {
+      "tasks": 10,
+      "trials": 20,
+      "reference_success": 5,
+      "candidate_success": 5,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "libero_goal": {
+      "tasks": 10,
+      "trials": 20,
+      "reference_success": 11,
+      "candidate_success": 11,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "libero_10": {
+      "tasks": 10,
+      "trials": 20,
+      "reference_success": 7,
+      "candidate_success": 7,
+      "regressions": 0,
+      "improvements": 0
+    }
+  },
+  "per_task": {
+    "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 1,
+      "candidate_success": 1,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 1,
+      "candidate_success": 1,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 1,
+      "candidate_success": 1,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 2,
+      "candidate_success": 2,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 2,
+      "candidate_success": 2,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 2,
+      "candidate_success": 2,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 1,
+      "candidate_success": 1,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 1,
+      "candidate_success": 1,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_alphabet_soup_and_place_it_in_the_basket": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_cream_cheese_and_place_it_in_the_basket": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_salad_dressing_and_place_it_in_the_basket": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 2,
+      "candidate_success": 2,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_bbq_sauce_and_place_it_in_the_basket": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 1,
+      "candidate_success": 1,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_ketchup_and_place_it_in_the_basket": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_tomato_sauce_and_place_it_in_the_basket": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_butter_and_place_it_in_the_basket": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_milk_and_place_it_in_the_basket": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_chocolate_pudding_and_place_it_in_the_basket": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 1,
+      "candidate_success": 1,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "pick_up_the_orange_juice_and_place_it_in_the_basket": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 1,
+      "candidate_success": 1,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "open_the_middle_drawer_of_the_cabinet": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 2,
+      "candidate_success": 2,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "put_the_bowl_on_the_stove": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 1,
+      "candidate_success": 1,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "put_the_wine_bottle_on_top_of_the_cabinet": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 2,
+      "candidate_success": 2,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "open_the_top_drawer_and_put_the_bowl_inside": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 1,
+      "candidate_success": 1,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "put_the_bowl_on_top_of_the_cabinet": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 1,
+      "candidate_success": 1,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "push_the_plate_to_the_front_of_the_stove": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "put_the_cream_cheese_in_the_bowl": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 1,
+      "candidate_success": 1,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "turn_on_the_stove": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "put_the_bowl_on_the_plate": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 2,
+      "candidate_success": 2,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "put_the_wine_bottle_on_the_rack": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 1,
+      "candidate_success": 1,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 2,
+      "candidate_success": 2,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 2,
+      "candidate_success": 2,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 0,
+      "candidate_success": 0,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 2,
+      "candidate_success": 2,
+      "regressions": 0,
+      "improvements": 0
+    },
+    "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it": {
+      "tasks": 1,
+      "trials": 2,
+      "reference_success": 1,
+      "candidate_success": 1,
+      "regressions": 0,
+      "improvements": 0
+    }
+  },
+  "protocol_max_delta": {
+    "reset_state": 0.0,
+    "states": 0.0,
+    "controls": 0.0,
+    "targets": 0.0,
+    "predicates": 0.0,
+    "reset_fixtures": 0.0,
+    "body_pose": 0.0,
+    "camera_pose": 0.0,
+    "done": 0.0,
+    "agentview_image": 0.0,
+    "robot0_eye_in_hand_image": 1.0,
+    "robot0_eef_pos": 0.0,
+    "robot0_eef_quat": 0.0,
+    "robot0_gripper_qpos": 0.0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "0": {
+    "steps": 588,
+    "first_success": 588,
+    "state_max_abs": 0,
+    "outcome_identical": true
+  },
+  "256": {
+    "steps": 588,
+    "first_success": 588,
+    "state_max_abs": 0,
+    "outcome_identical": true,
+    "frames_with_different_hash": 6,
+    "first_frame_delta": 258
+  }
+}
