@@ -183,3 +183,140 @@ repeat="$T/platform/native-snapshot-witness-qualified-reset"
 | 渲染与故障准备 | 双相机静态帧、腕机真实挂载与运动、投影和遮挡对照以及冻结策略首动作差已实测。平台当前无法回传指定物理步编号，已执行第三章的时序校验回退方案，完成 8 类坏帧注入与两种原生抓帧复现。 |
 
 使用 `python -m stage3.audit_delivery "$R"` 复核文件清单、示范与评测身份、判分及原生试点证据和受测限制，结果写入外置盘 `stage3/delivery-audit.json`。现有工作范围为第三章。物理步编号回传、Euler SDK/原生依赖替换、以及素材公开发布权分别需要平台交付或授权，相关复验留到具备条件时。
+
+## 第三章第 5–7 项补验
+
+外置盘 `stage3/platform/chapter3-probes` 保存了两张试点布局的控制 RPC、CPU 初态和计时证据，以及抽屉试点的无标记原始 PNG。
+
+- **单世界步进。** 两试点均按官方初态 0→1→0 重建 CPU 候选。六组结果都观察到单步 0.002 秒、每次策略动作 25 子步和 0.05 秒。读取保持状态时未推进时间。OrcaLab 服务在两张导入布局均报告默认步长 0.001 秒，`MJ_Step` 返回空回执；报告将服务端完成步数和时钟留空。
+- **控制与判分。** 两场景 RPC 返回 43 个速度自由度、43×43 质量矩阵和 43 维偏置力，两种接触接口也均有返回。当前布局返回零执行器和零 site，空控制写入成功仅说明接口可调用。Panda OSC 仍需要恢复末端参考点及力矩／夹爪通路，再做逐轴与示范对照。
+- **原始双相机。** 连续发送 8 次无标记 PNG 请求，每次等两个文件后才发下一次，共收到 16 张 256×256 图像。两轮均出现相机关节请求已改变而腕机回传位姿沿用上一请求的情况。在重复姿态及复用编号时，PNG 接口仍无实际物理步身份。此处两轮为客户端编号代次，用于复测请求，服务端重启后的旧帧验证沿用前文已有标记证据。正式评测仍需可验证的渲染完成信号。
+
+```bash
+export PYTHONPATH="$T/camera-probe-deps:$T/usd-build-deps"
+"$C" -m stage3.orcalab_control_probe "$R" "$T/platform" "$T/orcalab/bin/orcalab-cli" \
+  "$T/platform/chapter3-probes"
+"$C" -m stage3.orcalab_wrist_probe "$R" "$T/platform/guide-camera-input.json" \
+  "$T/platform" "$T/orcalab/bin/orcalab-cli" "$T/platform/chapter3-probes/wrist" \
+  --calibration "$T/platform/native-guide-wrist-calibration/wrist-motion.json" --serial-frames
+```
+
+### 从 OrcaLab 导出模型恢复控制接口
+
+用 `LoadLocalEnv` 和 `LoadContentFile` 从两个实际运行布局导出 MJCF 与引用网格。在离线副本中，按有名关节补入源模型的 7 个力矩执行器和 2 个夹爪执行器，并从源模型求出抓取 site 相对 Panda link7 的变换。两份模型分别完成零动作、七维正负单轴，共 15 个控制周期，每周期 25 子步、0.05 秒。末端 Jacobian 的有限差分最大误差分别为 2.28×10⁻¹⁰ 和 2.87×10⁻¹⁰。结果保存在 `platform/chapter3-probes/model-recovery`。本次控制执行在离线 MuJoCo 副本，在线 OrcaLab 资产的执行器与 site 仍待绑定。
+
+无标记相机复验在状态提交和 PNG 请求之间等待 250 毫秒。相比立即抓帧，同样 8 次请求的腕机位姿按预期交替，16 张原始图像已保存在 `platform/chapter3-probes/wrist-settled/serial-frames`。固定等待改善了本次观测时序，紧随发回的位姿不能单独证明两张图像来自同一已完成的物理子步。
+
+在前述控制探针命令末尾加 `--offline-controls`，输出目录使用 `"$T/platform/chapter3-probes/model-recovery"`。在腕机探针命令末尾加 `--serial-settle .25`，输出目录使用 `"$T/platform/chapter3-probes/wrist-settled"`。
+
+### 四条示范回放和无标记原始帧故障注入
+
+恢复模型按名称移植原始示范初态，并用与候选环境一致的 25 子步 OSC 时序重放四条动作序列。抽屉两条均完成 128 个控制步，碗盘两条分别完成 90 和 77 步。四条在第 1 个控制步出现位姿、关节状态和控制量差异，原参考成功的三条在对应终点没有触发成功谓词。初态下 Panda 七轴质量矩阵最大元素差为 0.546–0.549，偏置力最大分量差为 7.70–7.89。这说明恢复 site 与执行器后还需核对导入模型的动力学。差异明细位于外置盘 `platform/chapter3-probes/recovered-demo-replay`，评测口径仍使用原参考环境。
+
+把立即抓帧和等待 250 毫秒两次实机 PNG 的哈希逐张核对后，用这些图像注入迟到、提前、同姿态前一步、复用步号、其他抓取会话、缺帧、重复和截断等故障，共 56 次均被校验器拒收，4 对交换到达顺序的有效样本通过。此处身份由测试端注入，以验证校验器；正式原生抓帧仍须取得渲染端步号或可验证的完成信号。结果在 `platform/chapter3-probes/unmarked-frame-faults.json`。
+
+```bash
+probes="$T/platform/chapter3-probes"
+"$C" -m stage3.orcalab_recovered_replay "$R" "$probes/model-recovery" "$probes/recovered-demo-replay"
+"$C" -m stage3.orcalab_serial_frames "$probes/wrist/serial-frames" \
+  "$probes/wrist-settled/serial-frames" "$probes/unmarked-frame-faults.json"
+```
+
+对照模型显示导入后的 link7 保留了原连杆 0.5 kg 的质量，而原模型焊接在 link7 上的手部与夹爪壳体合计另有 0.8 kg。用平行轴定理恢复整组刚体的质量、质心和惯量后，离线重跑四条示范，初态七轴质量矩阵最大元素差降到 0.188–0.195，偏置力最大分量差降到 4.18–4.27。示范结局仍与未修复版相同。复跑时给 `orcalab_recovered_replay` 加 `--restore-wrist-inertia`，输出目录改为 `"$probes/recovered-demo-wrist-inertia"`。
+
+### 焊接子刚体惯量与原生重导入
+
+USD 导出现在把无独立关节的子体质量、质心和惯量合并到最近的动力学连杆。用新命名空间重导入 Panda，在新启动的 OrcaLab 中替换两张试点布局的机器人。两张布局生成的 MJCF 均读回 link7 为 1.3 kg、两个手指各为 0.11 kg，抽屉与碗盘的 42 组接触和判分复测全部一致。原布局保留。替换后的模型用离线 OSC 重跑四条示范，初态质量矩阵最大元素差为 0.164–0.171，偏置力最大分量差为 4.10–4.18，三条参考成功仍未复现。
+
+另在原导入模型的离线副本中，以各示范的相同初态做坐标系对照。将源惯性中心和主轴转换到导入连杆坐标系，并修正末端 site 方向，初态质量矩阵最大元素差降至 2.90–3.53 × 10⁻⁶，偏置力最大分量差降至 3.92 × 10⁻⁶–1.10 × 10⁻⁵。此结果验证初态坐标系错配是动力学偏差的重要来源。运行中首个控制周期仍有差异，示范成功结局尚未对齐。
+
+图形界面启动的 26.10.2 已完成无标记 PNG 抓帧。去掉 `DISPLAY` 和 `WAYLAND_DISPLAY`、以 `QT_QPA_PLATFORM=offscreen` 在独立工作目录做有界启动探测，未观察到引擎就绪或图像输出。该探测与图形实例共用主机，单独部署仍需验证。日志在外置盘 `platform/chapter3-probes/headless`。
+
+原生重导入、运行时 MJCF、控制和接触复测位于 `platform/chapter3-probes/inertia-asset`。初态坐标系试验使用 `orcalab_recovered_replay --align-inertial-frames`，结果位于 `platform/chapter3-probes/recovered-demo-aligned-inertia`。
+
+### 两套原生布局按官方种子复位、80 条覆盖回填
+
+对抽屉和碗盘各保存三份独立布局，按官方初态 0→1→0 重开场景和仿真服务。每轮用对应试次的固定家具位姿更新布局，再通过公开 RPC 绑定并恢复 17 个源关节。六轮的关节位置、速度以及四个自由物件的位置和朝向读回误差均为 0。桌、柜、炉、酒架各取一个实际碰撞体，换算回各自 Actor 局部坐标；seed 0 与 seed 1 的最大差约 1.01×10⁻⁸ m。服务可将默认步长 0.001 秒设为并读回 0.002 秒。仿真时钟和实际完成子步的回执仍缺，Panda 末端 site 查询为空，按名写入力矩执行器未被接受，因此这些证据用于签收坐标和布局复位，整套原生闭环单独标记待验。
+
+`coverage.json` 逐行汇总四套件 40 项、每项 2 种子，对照官方初态重跑了 80 次 CPU 复位，关联 80 条现有 CPU 闭环，并登记了两个试点、四条试次的原生坐标和碰撞体核对。其余条目保留源资产映射及待验证的实例。原始证据位于外置盘 `stage3/platform/chapter3-probes/fixture-restores-verified`。
+
+```bash
+probes="$T/platform/chapter3-probes"
+"$C" -m stage3.orcalab_control_probe "$R" "$T/platform" "$T/orcalab/bin/orcalab-cli" \
+  "$probes/fixture-restores-verified" --separate-fixture-layouts \
+  --panda-asset assets/_runtime/libero_stage3_inertia_panda/panda
+"$C" -m stage3.chapter3_coverage "$R" "$probes/coverage.json"
+```
+
+### 虚拟显示器抓帧和夹爪几何对照
+
+在 Linux 上将 Ubuntu 的 Xvfb 包解压到外置盘，使用私有 Xauthority 和禁用 TCP 的虚拟显示器 `:92`，以 Qt xcb 启动 OrcaLab。应用进程的 `DISPLAY` 确认为 `:92`，没有 Wayland 显示变量。用同一抽屉试点、同一腕机标定，完成 8 次双路抓帧，读取 16 张有效的 256×256 RGB。腕机回传位置按预期交替；用这批实际 PNG 再做身份和像素故障注入，56 次全部拒收。此方式依赖虚拟 X11，且帧仍缺引擎返回的物理步身份。软件包校验、启动日志、PNG 与报告均在 `platform/chapter3-probes/headless/xvfb`。
+
+夹爪复测发现，导入模型两侧的指垫尺寸与参考一致，初态中心各偏移约 20.83 mm，其中沿滑轴和垂直滑轴的分量各约 14.7 mm。以共享世界关节坐标系分别求 USD 两端的局部旋转，重导入后，指垫误差和四条示范结局均未改善。证据在 `platform/chapter3-probes/shared-joint-frame`。另在离线对照中校正手指原点与惯性坐标，成功复现一条抽屉和一条碗盘示范的成功结局；另一条抽屉仍失败，原本失败的碗盘第 0 条变为在第 68 步误成功。该修正仅用于诊断，不能作为正式物理资产验收。明细在 `platform/chapter3-probes/recovered-demo-aligned-fingers`。
+
+```bash
+# 停止占用该编辑工作区的 OrcaLab 后，在虚拟 X11 进程就绪时启动。
+virtual="$T/platform/chapter3-probes/headless/xvfb"
+env -u WAYLAND_DISPLAY DISPLAY=:92 XAUTHORITY="$(cat "$virtual/authority-path")" \
+  QT_QPA_PLATFORM=xcb "$T/platform/launch-with-chrome.sh"
+# 另开终端，复用前述腕机探针，输出放到 "$virtual/virtual-display-capture"。
+```
+
+虚拟显示器下又复跑了 8 次双路抓帧。每次先暂停服务，写入关节位置和零速度并执行前向计算，分别在抓帧前后读取运行时状态。8 次的运行时位置与速度在取帧期间逐项保持一致，16 张原图均已校验。对应证据在 `platform/chapter3-probes/headless/xvfb/held-runtime`。冻结读回证明采集窗口中的状态保持，不足以证明渲染队列消费的是这个物理子步。
+
+### OrcaLab 在线末端查询与 Panda 执行器
+
+运行时 USD 导入器支持从 MuJoCo USD 定义生成执行器。用 `export_usd --mjc-controls` 为 Panda 写入九个 `MjcActuator` 和 MuJoCo 场景定义，重新导入专用资产。两张 OrcaLab 布局均实际枚举了九个执行器，七个力矩通道的增益和限幅、两个夹爪位置通道的增益和仿射偏置均可读回。引擎枚举顺序与原 LIBERO 顺序相反，适配器按名称建立索引后再写控制向量。插入的 site 尚未出现在 `QueryAllSites` 中，因此在线控制取 link7 的位姿与固定局部变换，调用公开 `MJ_Jac` 得到末端点的 Jacobian。两场景各做了 14 组正负关节扰动，末端点位置最大误差低于 1.5×10⁻⁸ m，姿态最大误差低于 3.9×10⁻⁸ rad，在线 Jacobian 与有限差分的最大偏差均低于 7.6×10⁻¹⁰。此项解决了在线末端读回，但采样时钟仍需引擎确认。 [MuJoCo USD 执行器定义](https://github.com/google-deepmind/mujoco/blob/main/src/experimental/usd/mjcPhysics/schema.usda)
+
+新增在线 OSC 探针以 25 次单步请求执行一次策略动作，各子步读回关节状态、实际执行器力和命名状态。零动作保持时 Panda 手臂变化低于 1.1×10⁻⁹ rad，服务中编辑器辅助刚体仍会移动，因此运动检查只统计 Panda 的命名关节。原始结果位于外置盘 `platform/chapter3-probes/virtual-site` 与 `platform/chapter3-probes/mjc-controls`。
+
+```bash
+probes="$T/platform/chapter3-probes"
+"$C" -m stage3.orcalab_control_probe "$R" "$T/platform" "$T/orcalab/bin/orcalab-cli" \
+  "$probes/mjc-controls/native-demos-verified" --native-osc --native-demos \
+  --panda-asset assets/_runtime/libero_stage3_mjc_controls_panda/panda
+```
+
+在线 OSC 实测完成两张布局各 15 个控制周期，覆盖零动作、六轴双向扰动和夹爪开合，共记录 750 个单步请求后的力和状态回读。两侧六轴双向动作各 12 个周期均观测到 Panda 命名臂关节移动。七个臂力矩通道实际读回与写入逐步一致。在线重放四条固定动作示范也已完成。两条抽屉均跑到参考成功的第 128 步，成功谓词仍为假。碗盘负例在第 90 步保持失败，正例在参考成功的第 77 步仍为假。在线执行器和末端查询通路已可用，示范成功时序仍有差异，正式原生策略评测尚待验收。
+
+### 修正后的指垫资产在线复验
+
+两张试点的五档夹爪开合扫查表明，指垫的约 20.83 mm 平移偏差与开合量无关，校正向量跨布局的分量差低于 1 μm。使用测得的局部偏移更新手指的碰撞形状、视觉几何与质心，另存资产并重新导入 OrcaLab。再次扫查两场景的 20 个指垫位置，最大偏差为 1.48×10⁻⁷ m。
+
+修正资产的在线示范结果为：抽屉第 0 条第 128 步仍失败，第 1 条第 128 步成功；碗盘第 0 条提前在第 68 步误成功，第 1 条第 75 步成功，参考为第 77 步。两条正例恢复成功，另有一条漏判和一条误判，因此按诊断变体保存。尝试进一步直接写入所有连杆的惯性坐标时，五个连杆的校准量在两个布局间超过一致性阈值，工具拒绝生成该公共资产。相关数据位于外置盘 `platform/chapter3-probes/finger-corrected` 和 `platform/chapter3-probes/frame-calibrated`。
+
+`python -m stage3.audit_chapter3 "$probes"` 汇总阶段 5–7 的证据到 `chapter3-audit.json`，分别记录求解器、在线控制与判分结果，以及相机是否具备可验证的物理帧身份。
+
+### 碗盘双相机的跨运行复验
+
+`orcalab_wrist_probe --task put_the_bowl_on_the_plate` 可在碗盘布局自动配置固定相机和真实腕机挂点。Xvfb 下独立启动、停止、再重启两次仿真，复用请求编号 7300–7303，共得到 16 对、32 张无标记 256×256 RGB。每组的 OrcaLab 状态在取帧前后保持一致。用两次真实采集的图像注入跨运行、同姿态的前一步、缺帧、乱序等故障，56 次全部拒收，4 对合法乱序通过。故障身份由测试端注入，运行时图像仍缺渲染端返回的实际物理子步。证据位于 `platform/chapter3-probes/headless/xvfb/bowl-first`、`bowl-restart` 和 `bowl-restart-faults.json`。
+
+```bash
+for run in first restart; do
+  "$C" -m stage3.orcalab_wrist_probe "$R" \
+    "$T/platform/put_the_bowl_on_the_plate-seed0-guide-native-layout-contact.json" \
+    "$T/platform" "$T/orcalab/bin/orcalab-cli" "$virtual/bowl-$run" \
+    --task put_the_bowl_on_the_plate --serial-frames --serial-settle .25 \
+    --calibration "$T/platform/native-guide-wrist-calibration/wrist-motion.json"
+done
+"$C" -m stage3.orcalab_serial_frames "$virtual/bowl-first/serial-frames" \
+  "$virtual/bowl-restart/serial-frames" "$virtual/bowl-restart-faults.json"
+```
+
+### 按布局校准惯量后的在线对照
+
+给两张试点各导入一份独立的指垫修正与连杆惯量变体，保留不同的资产 ID。在线重放四条示范，逐步记录命名关节、末端点、控制量、接触和谓词。全部在第 1 个控制步发现状态或力矩差异；碗盘负例的碗盘接触首次分歧在第 57 步，第 68 步才误触发成功。两条正例恢复成功，抽屉第 1 条在第 128 步，与参考相同，碗盘第 1 条在第 76 步，早于参考 1 步。抽屉第 0 条在第 128 步仍失败。这两份模型留作对照，完整轨迹记录在 `platform/chapter3-probes/layout-inertia`。
+
+两张试点还分别进行了单步请求后的冻结抓帧。启动后设置并读回 0.002 秒步长，写入测试姿态、请求一次 `MJ_Step(1)`，读取步后位置和速度，再保持该状态抓取桌面与腕部原图。两任务各 8 对原图，抓帧前后读回状态逐项一致。步进回执仍为空，渲染端未回传物理子步身份。这组结果核实了「请求步进、读回、保持、抓取」链路，也保留了正式同步需要的服务端确认缺口。记录位于 `platform/chapter3-probes/headless/xvfb/stepped`；复跑时为对应任务的腕机探针加 `--serial-after-step`。
+
+### 第 5–7 点交付核对
+
+| 条目 | 本轮交付证据 | 正式评测边界 |
+|---|---|---|
+| 5. 单世界步进 | 两试点 CPU 0→1→0 共六轮，读回 0.002 秒单步及 0.05 秒控制周期，暂停读回保持状态。原生服务版本、步长设置、GPU 枚举与 Euler 导入失败另有记录。 | OrcaLab 的空步进回执无法用来签收引擎时钟。待运行包交付后复用探针实测 Euler。 |
+| 6. 在线控制、状态和判分 | 两试点各 15 组 OSC 探测，750 个单步请求逐步核对力矩与状态。四条在线固定示范记录第一个状态、力矩、接触和谓词分歧。改进布局的 42 组静态接触判分对照通过。40 项、80 条覆盖已逐试次登记。 | 轨迹和成败尚未全部对齐，所有候选资产变体均保留版本和差异记录。 |
+| 7. 原始双相机 | 两试点在 Xvfb 下逐请求暂停、读回状态并抓取 256×256 双路原图。保留单步后的串行抓帧、跨启动复用编号、相邻同姿态与坏帧样例。 | 采用本节预定的串行诊断交付路径，正式评测沿用已验收的相机配置，渲染端物理步身份待补验。 |
+
+在外置盘生成最终证据索引：`"$C" -m stage3.audit_chapter3 "$probes"`。
+
+GitHub 公开摘要见[第 5–7 点交付审计](../results/stage3/chapter3-audit.json)与[80 条试次覆盖](../results/stage3/chapter3-trial-coverage.json)。原始 PNG、模型、网格、逐步轨迹及调试日志保存在外置盘。

@@ -232,7 +232,7 @@ def compare_drawer(stub, env, report):
     report["goal_mismatches"] = [row["position"] for row in rows if row["native"] != row["reference"]]
 
 
-def run(resources, workspace, cli, output, task, suffix, contact_overrides, depth):
+def run(resources, workspace, cli, output, task, suffix, contact_overrides, depth, layout=None):
     def call(name, **kwargs):
         return call_editor(cli, workspace, name, **kwargs)
 
@@ -248,7 +248,7 @@ def run(resources, workspace, cli, output, task, suffix, contact_overrides, dept
         layout_stem = task + "-seed0" + suffix + "-native-layout"
         if contact_overrides:
             layout_stem += "-contact"
-        call("load_layout", layout_path=str(workspace / (layout_stem + ".json")))
+        call("load_layout", layout_path=str(layout or workspace / (layout_stem + ".json")))
         if task == TASK:
             source = read(workspace / (task + "-seed0" + suffix + "-actors.json"))
             target = source["cameras"]["agentview"]
@@ -295,6 +295,7 @@ if __name__ == "__main__":
     parser.add_argument("--suffix", default="")
     parser.add_argument("--contact-overrides", action="store_true")
     parser.add_argument("--depth", action="store_true")
+    parser.add_argument("--layout", type=Path, help="Use an explicit layout while retaining the reference task")
     args = parser.parse_args()
     run(*(getattr(args, name).resolve() for name in ("resources", "workspace", "cli", "output")),
-        args.task, args.suffix, args.contact_overrides, args.depth)
+        args.task, args.suffix, args.contact_overrides, args.depth, args.layout)

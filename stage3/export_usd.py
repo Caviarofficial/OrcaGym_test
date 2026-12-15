@@ -10,6 +10,8 @@ import numpy as np
 from PIL import Image
 from pxr import Gf, Sdf, Tf, Usd, UsdGeom, UsdPhysics, UsdShade
 
+from stage3.rigid_inertia import welded_inertia
+
 
 def vec(values):
     return Gf.Vec3f(*map(float, values))
@@ -115,7 +117,7 @@ def bind_texture(stage, root_path, shape, model, index, output):
     return True
 
 
-def build_model(model, name, output):
+def build_model(model, name, output, shared_joint_frame=False, mjc_controls=False):
     data = mujoco.MjData(model)
     mujoco.mj_forward(model, data)
     stage = Usd.Stage.CreateInMemory()
@@ -139,10 +141,10 @@ def build_model(model, name, output):
         if body in rigid:
             UsdPhysics.RigidBodyAPI.Apply(prim)
             inertia = UsdPhysics.MassAPI.Apply(prim)
-            inertia.CreateMassAttr(float(model.body_mass[body]))
-            inertia.CreateDiagonalInertiaAttr(vec(model.body_inertia[body]))
-            inertia.CreateCenterOfMassAttr(vec(model.body_ipos[body]))
-            quat = model.body_iquat[body]
+            _, mass, center, moments, quat = welded_inertia(model, data, body)
+            inertia.CreateMassAttr(mass)
+            inertia.CreateDiagonalInertiaAttr(vec(moments))
+            inertia.CreateCenterOfMassAttr(vec(center))
             inertia.CreatePrincipalAxesAttr(Gf.Quatf(float(quat[0]), vec(quat[1:])))
     counts = dict(visual=0, textured_meshes=0, collision=0, joints=0)
     for i in range(model.ngeom):
@@ -184,8 +186,10 @@ def build_model(model, name, output):
         if kind == mujoco.mjtJoint.mjJNT_FREE:
             continue
         parent = int(model.body_parentid[model.jnt_bodyid[i]])
-        author_joint(stage, root.GetPath(), paths, rigid_owner(model, parent), model, data, i)
+        author_joint(stage, root.GetPath(), paths, rigid_owner(model, parent), model, data, i, shared_joint_frame)
         counts["joints"] += 1
+    if mjc_controls:
+        author_mjc_controls(stage, root.GetPath(), paths, model, data)
     stage.GetRootLayer().Export(str(output))
     reopened = Usd.Stage.Open(str(output))
     if not reopened.GetDefaultPrim():
@@ -193,7 +197,7 @@ def build_model(model, name, output):
     return counts
 
 
-def author_joint(stage, base, paths, parent, model, data, index):
+def author_joint(stage, base, paths, parent, model, data, index, shared_joint_frame=False):
     kind = model.jnt_type[index]
     path = base.AppendChild(Tf.MakeValidIdentifier("joint_" + model.joint(index).name))
     if kind == mujoco.mjtJoint.mjJNT_SLIDE:
@@ -217,7 +221,55 @@ def author_joint(stage, base, paths, parent, model, data, index):
         local = Gf.Rotation(Gf.Vec3d(1, 0, 0), Gf.Vec3d(*map(float, axis))).GetQuat()
         getattr(joint, f"CreateBody{number}Rel")().SetTargets([paths[body]])
         getattr(joint, f"CreateLocalPos{number}Attr")().Set(vec(frame.T @ (data.xanchor[index] - origin)))
+        if shared_joint_frame:
+            # Use one world orientation so the two joint frames have identical roll.
+            world = Gf.Rotation(Gf.Vec3d(1, 0, 0), Gf.Vec3d(*map(float, data.xaxis[index]))).GetQuat()
+            basis = np.empty(9)
+            quaternion = np.r_[world.GetReal(), list(world.GetImaginary())]
+            mujoco.mju_quat2Mat(basis, quaternion)
+            local = orientation(frame.T @ basis.reshape(3, 3))
         getattr(joint, f"CreateLocalRot{number}Attr")().Set(Gf.Quatf(local))
+
+
+def author_mjc_controls(stage, base, paths, model, data):
+    """Author the MuJoCo USD schema for the Panda control import experiment."""
+    UsdPhysics.Scene.Define(stage, base.AppendChild("physics_scene")).GetPrim().AddAppliedSchema("MjcSceneAPI")
+    for i in range(model.nu):
+        name = model.actuator(i).name
+        if (model.actuator_trntype[i] != 0 or model.actuator_dyntype[i] != 0
+                or model.actuator_gaintype[i] != 0 or model.actuator_biastype[i] not in (0, 1)):
+            raise ValueError(f"Unsupported actuator for MuJoCo USD export: {name}")
+        joint = model.joint(int(model.actuator_trnid[i, 0])).name
+        target = base.AppendChild(Tf.MakeValidIdentifier("joint_" + joint))
+        prim = stage.DefinePrim(base.AppendChild(Tf.MakeValidIdentifier(name)), "MjcActuator")
+        prim.CreateRelationship("mjc:target").SetTargets([target])
+        attrs = {"mjc:dynType": (Sdf.ValueTypeNames.Token, "none"),
+                 "mjc:gainType": (Sdf.ValueTypeNames.Token, "fixed"),
+                 "mjc:biasType": (Sdf.ValueTypeNames.Token, "affine" if model.actuator_biastype[i] else "none"),
+                 "mjc:gear": (Sdf.ValueTypeNames.DoubleArray, model.actuator_gear[i].tolist()),
+                 "mjc:gainPrm": (Sdf.ValueTypeNames.DoubleArray, model.actuator_gainprm[i].tolist()),
+                 "mjc:biasPrm": (Sdf.ValueTypeNames.DoubleArray, model.actuator_biasprm[i].tolist())}
+        for label, limits, active in (
+                ("ctrl", model.actuator_ctrlrange[i], model.actuator_ctrllimited[i]),
+                ("force", model.actuator_forcerange[i], model.actuator_forcelimited[i])):
+            attrs[f"mjc:{label}Limited"] = (Sdf.ValueTypeNames.Token, "true" if active else "false")
+            if active:
+                for name_bound, value in zip(("min", "max"), limits, strict=True):
+                    attrs[f"mjc:{label}Range:{name_bound}"] = (Sdf.ValueTypeNames.Double, float(value))
+        for key, (value_type, value) in attrs.items():
+            prim.CreateAttribute(key, value_type, custom=False).Set(value)
+    for i in range(model.nsite):
+        name = model.site(i).name
+        if name != "gripper0_grip_site":
+            continue
+        owner = rigid_owner(model, int(model.site_bodyid[i]))
+        frame = data.xmat[owner].reshape(3, 3)
+        shape = UsdGeom.Sphere.Define(stage, paths[owner].AppendChild(name))
+        shape.CreateRadiusAttr(float(model.site_size[i, 0]))
+        shape.GetPrim().AddAppliedSchema("MjcSiteAPI")
+        shape.GetPrim().AddAppliedSchema("NewtonSiteAPI")
+        pose(shape.GetPrim(), frame.T @ (data.site_xpos[i] - data.xpos[owner]),
+             frame.T @ data.site_xmat[i].reshape(3, 3))
 
 
 def main():
@@ -225,13 +277,15 @@ def main():
     parser.add_argument("catalog", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("models", nargs="+")
+    parser.add_argument("--shared-joint-frame", action="store_true")
+    parser.add_argument("--mjc-controls", action="store_true")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     for name in args.models:
         with TemporaryDirectory() as folder, ZipFile(args.catalog / f"{name}.zip") as archive:
             archive.extractall(folder)
             model = mujoco.MjModel.from_xml_path(str(Path(folder) / (name + ".xml")))
-            print(name, build_model(model, name, args.output / f"{name}.usda"), flush=True)
+            print(name, build_model(model, name, args.output / f"{name}.usda", args.shared_joint_frame, args.mjc_controls), flush=True)
 
 
 if __name__ == "__main__":

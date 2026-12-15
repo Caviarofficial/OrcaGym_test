@@ -1,0 +1,2196 @@
+{
+  "summary": {
+    "tasks": 40,
+    "trials": 80,
+    "source_mapped": 80,
+    "cpu_restores": 80,
+    "cpu_closed_loop": 80,
+    "native_layout_pilots": 2,
+    "native_trials_with_coordinate_checks": 4,
+    "native_trials_with_fixture_collider_checks": 4,
+    "native_full_restores_verified": 0,
+    "native_closed_loop_verified": 0
+  },
+  "trials": [
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "4e3eaf7a315bc3bafb6db4837c8eef0e5f8aea717782a2a3ea33139392d966ed",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 76,
+          "reference_success": true,
+          "reference_steps": 76
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "d116842e01703fbea595511db813a3816c8d9f2302b4e979ebec4f15b7a750a2",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 118,
+          "reference_success": true,
+          "reference_steps": 118
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "408c455fb617e5320060d643ef80ec2035d4e98600659cc3deb5a1e85482bf76",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 99,
+          "reference_success": true,
+          "reference_steps": 99
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "36424fa758f0e72399a35cefa285d0658e4b5bd17bfb3e2127f85aa2e0944517",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 83,
+          "reference_success": true,
+          "reference_steps": 83
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "2e3f91b350eaef1b23c2d4ee14c513b2158a106bff7ed6c249b58e2cf89367f4",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 142,
+          "reference_success": true,
+          "reference_steps": 142
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "63f019944e240d60a5770936f1eaa3853e38bbfeb1c26c987826fb004ed4346c",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "d81530779b15be6bdfe4935a7a802102e3e3883823b29fefd40a2131e50fd515",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 108,
+          "reference_success": true,
+          "reference_steps": 108
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "501105aff4e1897d96cac0d0ee69fc702ad209e317511807e27df8b421ae1f2a",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 127,
+          "reference_success": true,
+          "reference_steps": 127
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "aef30979e2ee8c9893c9161c881264362f750a34df952f381e3969a567688451",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "885cdd89e3d71824f79e4f0ae4711f9ca04367c0011147cb657ecc32be3f375b",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "6cd4976519943bdc84677396a6e2942e9816ae87e56fc72943914e147f9b6e1e",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "4404ff0ecec75d07dbe02cdb0a6284fb3b24c79f2c164987433f00d3b885948c",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "02feb7104ff3af12f1247c461997f1113686f704fb702cd3280d6bfba56e6f71",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 137,
+          "reference_success": true,
+          "reference_steps": 137
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "65b4e812d49c1bc043dd16e4226442779ebaaf106dca39030d9a8576460bc091",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 147,
+          "reference_success": true,
+          "reference_steps": 147
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_ketchup_and_place_it_in_the_basket",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "18c4d582007cfa2a76303af28f67aeab015a8f95fac59ea882ec786c120b8919",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "000a33b33f0beeee61ad6bc3f11f362fd5d9c6d8ecf7a7627575d9ebc775e121",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_butter_and_place_it_in_the_basket",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "bad9bba0fbdf574e67aa4f37c8ec45b157b0f587a4f1c255fef5f0c2c146998d",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_milk_and_place_it_in_the_basket",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "f0161129a0b12199cbd541c0b406015976bbf13af728ecb767c63c5ca8c8b34b",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "b50e9e8d6831fdd4481179c1ce2f962065ef508c5d358045cfe9d26cc3547dad",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 172,
+          "reference_success": true,
+          "reference_steps": 172
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "c838e04306b82002976ee1b73da8a9d0f2d09cd7e51442e899862c51e19b0da9",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 145,
+          "reference_success": true,
+          "reference_steps": 145
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "open_the_middle_drawer_of_the_cabinet",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 9,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "simulation_clock_and_controller_state",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": true,
+      "native_coordinate_checks": 2,
+      "native_fixture_collider_checks": 2,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 148,
+          "reference_success": true,
+          "reference_steps": 148
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "put_the_bowl_on_the_stove",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "5b071f3bb26bf0ce3b866621d8c9037d793aae5d25f9ae686a1d9048c4e56b88",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 89,
+          "reference_success": true,
+          "reference_steps": 89
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "c42c3f992ef65b98b14e2f505837a6a31516c00a1afabd0607aa6d70362ca6fd",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 94,
+          "reference_success": true,
+          "reference_steps": 94
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "open_the_top_drawer_and_put_the_bowl_inside",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "cbedd58789f8211e0c0435637d9c71750d5aa2ae3216b354ec03b6630c8caa78",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 178,
+          "reference_success": true,
+          "reference_steps": 178
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "ed35dbd746e6efe630908bc93ea0659cc4c4cd10cd9c1c1ccc336fb2012cb5dd",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "push_the_plate_to_the_front_of_the_stove",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "cea30572c1ece1c5d5a53c64fef51544c3a02dbb6bf6bc06d02d3a03ea719aa7",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "485e7e27990ed3190e7ef7d9cf4bf2a79fb673410033ced06a99f184b74e9c95",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "turn_on_the_stove",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "7c961c34d695eb9099bdabaf55dfe7c856665830c84ca2555affd2788d70a8a3",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "put_the_bowl_on_the_plate",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 9,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "simulation_clock_and_controller_state",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": true,
+      "native_coordinate_checks": 2,
+      "native_fixture_collider_checks": 2,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "66b1883f351c4c374c742516714921b55bd5eca7fd6f0fa8e2e0a86abff19ccd",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 76,
+          "reference_success": true,
+          "reference_steps": 76
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "put_the_wine_bottle_on_the_rack",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "c12cdf642eb5c7b4fd04e4d3b55870f592770742ee5434ad8f80eda6168c9654",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 159,
+          "reference_success": true,
+          "reference_steps": 159
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 11,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "747b653b2ca1feeae8f3bd994880ce743730993ea5ce4bd003623e877f26b3bd",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 11,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "5abdf8f466f490901dee9f931b32eb181b2928eaa17bb6379742f988581d564a",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 5,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "9ae67aa7e7dd9987ecd1f2930e2b061fb66a414dd94e4b575417356a556cbd90",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 6,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "ea2ad0a67ceabe915bc4744e8231bf7fe71bddb74ff8c67eae6c821ff82078a4",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 262,
+          "reference_success": true,
+          "reference_steps": 262
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 8,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "4365b3c5a82da7f8818c11ef5fd494c4890c17c4c3e27948dc290a9ac2f08131",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 5,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "407c3d5eb11fd5b33bd2a6dea73a37415a99d7e72f0cc291074de29b1c63c37c",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 208,
+          "reference_success": true,
+          "reference_steps": 208
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 7,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "533340bd717874417ec05cd3d626b05c9464795440da917ce21e8a0a6fc50f72",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 8,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "d02d4d5533fbcab414bfc49e4896182cd40e173dfa6316e39a2b418e902ae826",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 5,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "61a34575b44313156895ce73996cf18dd243c396572fd0e1cd476e0e9fbe70af",
+        "initial_predicates": [
+          false,
+          false,
+          true
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 367,
+          "reference_success": true,
+          "reference_steps": 369
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "seed": 0,
+      "official_index": 0,
+      "source_instances_mapped": 5,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "ea7db2b727794199cfa1e42f8d924c5841e4af18716a392adf30d5517114c87f",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "6c2936dc25a97728b811f9db579687d011cbd231d5472e985775a67ca9892cf8",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "b8757ca36fc25bb010af8934ff98b8d3a221cbd3a5e38e7b07cc8055c3108a0b",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "05962fe9baf173d80806225d32a331fa8eedcdb5c14a085ee5354715380c0f8f",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "3a92ca9cb754b9daca5db603179f05e323c01209edfaf5d287655d5998252f9f",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 84,
+          "reference_success": true,
+          "reference_steps": 84
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "d1f552d41794709fdcdccf886e4be6384f15a50c1d0e6227a99e08d86e19e23e",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 136,
+          "reference_success": true,
+          "reference_steps": 136
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "7e74f7975ea3899ecb94c8bee1f302127d74c600d13393826d7537db89bf9cc1",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "1f2318d9cbd670217d18ba98020fb95f9969550b5cb30709224eb6f2d08319cf",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 106,
+          "reference_success": true,
+          "reference_steps": 106
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "9fb3287b9233e63f3c25de74a5c1697d6c3e3ce33d71da6cb975e98884df7b65",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "50873b51eb943c92ce71438551a26675e253fe37622918167c060a16477577f7",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 94,
+          "reference_success": true,
+          "reference_steps": 94
+        }
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "9f7e0be6c15a36f64dae1f64c4e89799ab70078be2b9977ab38bce16aee041cf",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "2fe669827623c130cb212d851d2ac5189aa22d888856b2c056ee744b2b698bcc",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "33644d67933758f98da6287e62ed0fa79250d398107872e297d7db728895fdbe",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "add76fa3d08f814a7d0386ffc26809a576a23aa066136e5b2401e8a3d0cb2cb6",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 138,
+          "reference_success": true,
+          "reference_steps": 138
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "ad690ab94fbf2f764585e70aec14965559b24969f648d166ecd77cf891ce2d1e",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_ketchup_and_place_it_in_the_basket",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "57923257e1d175487c4f0e7c807e9bbfa3dbbc380c02dfe93a980d1653466ca0",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "ce18466b08cc9ed61a3a64e9f8a363617e8242fcb2975e9e0bac1a3845e41a83",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_butter_and_place_it_in_the_basket",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "213f81733d30323e27ea912a5a9736830957529d3201943a1ada7f5590f8a4f5",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_milk_and_place_it_in_the_basket",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "0d8646c3a118eb8d7800f6e46da313f878869576770acb0ee6642367eb44c46f",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "f59e6162c8966e38f6cbae0ba82aff1e970c277dcd663e4281efbbf2be545807",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "1ce8b67bedcf53a4e0d7aa0cb8a7e22103512377a098ef7b5a22e4f8a5053f95",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "open_the_middle_drawer_of_the_cabinet",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 9,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "simulation_clock_and_controller_state",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": true,
+      "native_coordinate_checks": 1,
+      "native_fixture_collider_checks": 1,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "7e37e0c67213d1237e09e0e5e381cd9bfd4b0bfc2013807549c0436c0e84e655",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 135,
+          "reference_success": true,
+          "reference_steps": 135
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "put_the_bowl_on_the_stove",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "47e9640340fe238deaea2e8cd7141ddbbea5ff9c12c6d6fe4fb3bd85548ae8f4",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "308379f3c9ef898967cc893ecaad04955b92fb6d89fe719d899d570a551d984a",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 104,
+          "reference_success": true,
+          "reference_steps": 104
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "open_the_top_drawer_and_put_the_bowl_inside",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "acd41999401211210e0f72397b0675d42bf32cd44f1a92fe0ca1a187d034b1e4",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "a24dd942d9f6deb711a6954ba2dbccbfc86fa8b5b573ae8a376087b051fe62a0",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 95,
+          "reference_success": true,
+          "reference_steps": 95
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "push_the_plate_to_the_front_of_the_stove",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "5ce7bdf94e5030da4f2cdaecaf680d5607faec8614ca63773f1b67ef045d78bf",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "966aeb21a670231379b9f10d6cbfc0eb03741996551ca163b501e5552fab08ac",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 91,
+          "reference_success": true,
+          "reference_steps": 91
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "turn_on_the_stove",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "6ed4fb1cdb6d5927c9218cefcee028079c38692f569c46fb11e9e83d0b26b01a",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "put_the_bowl_on_the_plate",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 9,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "simulation_clock_and_controller_state",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": true,
+      "native_coordinate_checks": 1,
+      "native_fixture_collider_checks": 1,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "458b021de5c47d7b23306d6e7f714ef3c2c55174aa4b2281816d6c3792f408cb",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 75,
+          "reference_success": true,
+          "reference_steps": 75
+        }
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": "put_the_wine_bottle_on_the_rack",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 9,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "f1c7fced4b7c530aed064a27d8714e966e8a2a9c12a4abf8ba2bbb56b9d2a483",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 11,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "cf85ed132ae09bfad8798a3126b14879071228e0e2e7bd17c3e9d20e519cdb5a",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 11,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "cd3e7f86ef217ee7b7d26cc505b3f56ea8f49664ef10f6749270dfcd39dd17a6",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 5,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "453d74e45f2f7141904a047d4237db1ee0b5576fe7a3f6c2cb4801e83bacb88a",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 6,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "4163733ff3615b450aeebdbe916059b6c8b8f899330378fde0f00efc2f795efe",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 244,
+          "reference_success": true,
+          "reference_steps": 244
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 8,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "b55dd89278457f3c00d7b4d871dc8d64e84534e5a119dd35a53e5a152c831d6a",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 5,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "fbf82707bd0a7721f0e118ac32aad30182e487e7a940bec7128ad6f18457e139",
+        "initial_predicates": [
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 148,
+          "reference_success": true,
+          "reference_steps": 148
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 7,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "606fa88e4dcd86bf0c84c6c2954eb002166e93037b39e7ed893f0c41e7a15577",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 8,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "44f0d75550c414e622b03a43e56497e8c9bd0fe4a494c1d2b9c0c9625ed80120",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": false,
+          "reference_steps": 600
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 5,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "cf1b859b0688c3c3ea64fba0ab5bd29b88ff7f28dc5893df4cb7564ac4db8cce",
+        "initial_predicates": [
+          false,
+          false,
+          true
+        ],
+        "closed_loop": {
+          "success": false,
+          "steps": 600,
+          "reference_success": true,
+          "reference_steps": 588
+        }
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "seed": 1,
+      "official_index": 1,
+      "source_instances_mapped": 5,
+      "exact_native_instances": 0,
+      "native_full_restore_verified": false,
+      "native_restore_remaining": "native_layout_not_tested",
+      "native_closed_loop_verified": false,
+      "native_layout_reopened": false,
+      "native_coordinate_checks": 0,
+      "native_fixture_collider_checks": 0,
+      "cpu": {
+        "restored": true,
+        "state_sha256": "8a1664e433521b5f995c9840cd9d41bf796b38742e57ad57786d67076de8b0cd",
+        "initial_predicates": [
+          false,
+          false
+        ],
+        "closed_loop": {
+          "success": true,
+          "steps": 241,
+          "reference_success": true,
+          "reference_steps": 241
+        }
+      }
+    }
+  ]
+}

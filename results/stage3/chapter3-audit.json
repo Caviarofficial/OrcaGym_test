@@ -1,0 +1,286 @@
+{
+  "section5": {
+    "cpu_restores": 80,
+    "cpu_closed_loop_records": 80,
+    "pilot_timing": [
+      {
+        "task": "open_the_middle_drawer_of_the_cabinet",
+        "cpu_cases": 3,
+        "simulator": "MuJoCoSimCore",
+        "service_timestep": 0.002
+      },
+      {
+        "task": "put_the_bowl_on_the_plate",
+        "cpu_cases": 3,
+        "simulator": "MuJoCoSimCore",
+        "service_timestep": 0.002
+      }
+    ],
+    "native_configuration_and_control": [
+      {
+        "task": "open_the_middle_drawer_of_the_cabinet",
+        "timestep": 0.002,
+        "verified_arm_writes": 375,
+        "arm_motion_cases": 12,
+        "demos": [
+          {
+            "episode": 0,
+            "steps": 128,
+            "success": false,
+            "reference_success": true,
+            "first_predicate_difference": 128
+          },
+          {
+            "episode": 1,
+            "steps": 128,
+            "success": false,
+            "reference_success": true,
+            "first_predicate_difference": 128
+          }
+        ]
+      },
+      {
+        "task": "put_the_bowl_on_the_plate",
+        "timestep": 0.002,
+        "verified_arm_writes": 375,
+        "arm_motion_cases": 12,
+        "demos": [
+          {
+            "episode": 0,
+            "steps": 90,
+            "success": false,
+            "reference_success": false,
+            "first_predicate_difference": null
+          },
+          {
+            "episode": 1,
+            "steps": 77,
+            "success": false,
+            "reference_success": true,
+            "first_predicate_difference": 77
+          }
+        ]
+      }
+    ],
+    "euler_import": [
+      {
+        "task": "open_the_middle_drawer_of_the_cabinet",
+        "stage": "import",
+        "confirmed_steps": 0
+      },
+      {
+        "task": "put_the_bowl_on_the_plate",
+        "stage": "import",
+        "confirmed_steps": 0
+      }
+    ]
+  },
+  "section6": {
+    "coverage": {
+      "tasks": 40,
+      "trials": 80,
+      "source_mapped": 80,
+      "cpu_restores": 80,
+      "cpu_closed_loop": 80,
+      "native_layout_pilots": 2,
+      "native_trials_with_coordinate_checks": 4,
+      "native_trials_with_fixture_collider_checks": 4,
+      "native_full_restores_verified": 0,
+      "native_closed_loop_verified": 0
+    },
+    "online_osc": [
+      {
+        "task": "open_the_middle_drawer_of_the_cabinet",
+        "timestep": 0.002,
+        "verified_arm_writes": 375,
+        "arm_motion_cases": 12,
+        "demos": [
+          {
+            "episode": 0,
+            "steps": 128,
+            "success": false,
+            "reference_success": true,
+            "first_predicate_difference": 128
+          },
+          {
+            "episode": 1,
+            "steps": 128,
+            "success": false,
+            "reference_success": true,
+            "first_predicate_difference": 128
+          }
+        ]
+      },
+      {
+        "task": "put_the_bowl_on_the_plate",
+        "timestep": 0.002,
+        "verified_arm_writes": 375,
+        "arm_motion_cases": 12,
+        "demos": [
+          {
+            "episode": 0,
+            "steps": 90,
+            "success": false,
+            "reference_success": false,
+            "first_predicate_difference": null
+          },
+          {
+            "episode": 1,
+            "steps": 77,
+            "success": false,
+            "reference_success": true,
+            "first_predicate_difference": 77
+          }
+        ]
+      }
+    ],
+    "corrected_gripper": [
+      {
+        "task": "open_the_middle_drawer_of_the_cabinet",
+        "max_pad_error_m": 1.477385929526181e-07,
+        "outcomes": [
+          {
+            "episode": 0,
+            "steps": 128,
+            "success": false,
+            "reference_success": true,
+            "first_predicate_difference": 128
+          },
+          {
+            "episode": 1,
+            "steps": 128,
+            "success": true,
+            "reference_success": true,
+            "first_predicate_difference": null
+          }
+        ]
+      },
+      {
+        "task": "put_the_bowl_on_the_plate",
+        "max_pad_error_m": 1.1441302176553348e-07,
+        "outcomes": [
+          {
+            "episode": 0,
+            "steps": 68,
+            "success": true,
+            "reference_success": false,
+            "first_predicate_difference": 68
+          },
+          {
+            "episode": 1,
+            "steps": 75,
+            "success": true,
+            "reference_success": true,
+            "first_predicate_difference": 75
+          }
+        ]
+      }
+    ],
+    "calibrated_layout_checks": [
+      {
+        "task": "open_the_middle_drawer_of_the_cabinet",
+        "contact_cases": 6,
+        "contact_mismatches": [],
+        "demos": [
+          {
+            "episode": 0,
+            "steps": 128,
+            "success": false,
+            "reference_success": true,
+            "first_difference": {
+              "actuator_max_delta": 1,
+              "named_scalar_joint_max_delta": 1,
+              "eef_position_delta_m": 1,
+              "predicate": 128,
+              "contact": null
+            }
+          },
+          {
+            "episode": 1,
+            "steps": 128,
+            "success": true,
+            "reference_success": true,
+            "first_difference": {
+              "actuator_max_delta": 1,
+              "named_scalar_joint_max_delta": 1,
+              "eef_position_delta_m": 1,
+              "predicate": null,
+              "contact": null
+            }
+          }
+        ]
+      },
+      {
+        "task": "put_the_bowl_on_the_plate",
+        "contact_cases": 36,
+        "contact_mismatches": [],
+        "demos": [
+          {
+            "episode": 0,
+            "steps": 68,
+            "success": true,
+            "reference_success": false,
+            "first_difference": {
+              "actuator_max_delta": 1,
+              "named_scalar_joint_max_delta": 1,
+              "eef_position_delta_m": 1,
+              "predicate": 68,
+              "contact": 57
+            }
+          },
+          {
+            "episode": 1,
+            "steps": 76,
+            "success": true,
+            "reference_success": true,
+            "first_difference": {
+              "actuator_max_delta": 1,
+              "named_scalar_joint_max_delta": 1,
+              "eef_position_delta_m": 1,
+              "predicate": 76,
+              "contact": null
+            }
+          }
+        ]
+      }
+    ],
+    "online_demo_outcomes_match": false
+  },
+  "section7": {
+    "native_unmarked_sessions": {
+      "held-runtime": {
+        "pairs": 8,
+        "raw_images": 16,
+        "physical_step_verified": false
+      },
+      "bowl-first": {
+        "pairs": 8,
+        "raw_images": 16,
+        "physical_step_verified": false
+      },
+      "bowl-restart": {
+        "pairs": 8,
+        "raw_images": 16,
+        "physical_step_verified": false
+      }
+    },
+    "after_single_step": {
+      "open_the_middle_drawer_of_the_cabinet": {
+        "pairs": 8,
+        "renderer_step_confirmation": false
+      },
+      "put_the_bowl_on_the_plate": {
+        "pairs": 8,
+        "renderer_step_confirmation": false
+      }
+    },
+    "faults_rejected": {
+      "held-runtime-faults": 56,
+      "bowl-restart-faults": 56
+    },
+    "fallback_evidence": "unmarked_serial_probe_and_fault_injections",
+    "formal_camera_configuration": "existing_qualified_path",
+    "physical_step_verified": false,
+    "virtual_display": "Xvfb"
+  }
+}

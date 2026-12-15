@@ -39,11 +39,25 @@ def correction(calibration):
                            transform(ref["position"], np.asarray(ref["rotation"]).reshape(3, 3)))
 
 
-def make_layout(resources, source, output, target_joint, delta, calibration):
-    task = "open_the_middle_drawer_of_the_cabinet"
+DRAWER = "open_the_middle_drawer_of_the_cabinet"
+BOWL = "put_the_bowl_on_the_plate"
+
+
+def read_camera_layout(source):
+    layout = read(source)
+    existing = {actor["name"] for actor in layout["actors"]}
+    for name, prefab in (("agentview", "mujococamera256"),
+                         ("robot0_eye_in_hand", "mujococamera512")):
+        if name not in existing:
+            layout["actors"].append(dict(name=name, path=f"/{name}", type="AssetActor",
+                                         asset_path=f"prefabs/{prefab}", transform={"scale": 1.0}))
+    return layout
+
+
+def make_layout(resources, source, output, target_joint, delta, calibration, task=DRAWER):
     trials = read(resources / "stage3/trials.json")["trials"]
     row = next(x for x in trials if x["task"] == task and x["initial_index"] == 0)
-    layout = read(source)
+    layout = read_camera_layout(source)
     actors = {item["name"]: item for item in layout["actors"]}
     arm, wrist = actors["robot0_base"], actors["robot0_eye_in_hand"]
     link_override = next(item for item in arm["entity_overrides"]
@@ -112,14 +126,14 @@ def capture(server, output, qpos, index):
 
 
 def run(resources, source, workspace, cli, output, joint_name, delta, calibration, check_streams, retransmit,
-        witness=False, witness_reset_from=None):
+        witness=False, witness_reset_from=None, serial_frames=False, serial_settle=0.0, task=DRAWER, serial_after_step=False):
     def call(name, **kwargs):
         return call_editor(cli, workspace, name, **kwargs)
 
     output.mkdir(parents=True, exist_ok=True)
     layout = output / "mounted-wrist-layout.json"
-    reference = make_layout(resources, source, layout, joint_name, delta, calibration)
-    report = {"reference": reference, "camera_basis": "native_positive_y"}
+    reference = make_layout(resources, source, layout, joint_name, delta, calibration, task)
+    report = {"task": task, "reference": reference, "camera_basis": "native_positive_y"}
     if calibration:
         report["calibration"] = str(calibration)
     started = False
@@ -134,7 +148,7 @@ def run(resources, source, workspace, cli, output, joint_name, delta, calibratio
     attach = [str(app / "python"), "-m", "stage3.orcalab_mount",
               str(workspace), str(layout), str(tree_file)]
     try:
-        pilot = read(source)
+        pilot = read_camera_layout(source)
         cameras = [item for item in pilot["actors"] if item["name"] in ("agentview", "robot0_eye_in_hand")]
         pilot["actors"] = [item for item in pilot["actors"] if item not in cameras]
         if witness:
@@ -144,7 +158,7 @@ def run(resources, source, workspace, cli, output, joint_name, delta, calibratio
         base = output / "runtime-base-layout.json"
         write(base, pilot)
         call("load_layout", layout_path=str(base))
-        target_file = workspace / "open_the_middle_drawer_of_the_cabinet-seed0-actors.json"
+        target_file = workspace / f"{task}-seed0-actors.json"
         targets = read(target_file)["cameras"]
         for camera in cameras:
             name = camera["name"]
@@ -198,6 +212,11 @@ def run(resources, source, workspace, cli, output, joint_name, delta, calibratio
                 errors.append(dict(position_m=math.dist(pose["position"], expected["position"]),
                                    rotation_deg=float(np.degrees(error.magnitude()))))
             report["reference_errors"] = errors
+            if serial_frames:
+                from stage3.orcalab_serial_frames import probe
+
+                report["serial_frames"] = probe(server, output / "serial-frames", indices[target], serial_settle,
+                                                serial_after_step)
             if check_streams:
                 roles = {role: next(name for name in camera_names if name.startswith(prefab)) for role, prefab in
                          (("agentview", "mujococamera256"), ("robot0_eye_in_hand", "mujococamera512"))}
@@ -228,6 +247,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("resources", "source", "workspace", "cli", "output"):
         parser.add_argument(name, type=Path)
+    parser.add_argument("--task", choices=(DRAWER, BOWL), default=DRAWER)
     parser.add_argument("--joint", default="robot0_joint6")
     parser.add_argument("--delta", type=float, default=.25)
     parser.add_argument("--calibration", type=Path)
@@ -236,9 +256,16 @@ if __name__ == "__main__":
     parser.add_argument("--witness", action="store_true", help="Probe visual tagging in a disposable pilot layout")
     parser.add_argument("--witness-reset-from", type=Path,
                         help="Repeat the step numbers after restart and inject prior-run PNGs")
+    parser.add_argument("--serial-frames", action="store_true")
+    parser.add_argument("--serial-settle", type=float, default=0.0)
+    parser.add_argument("--serial-after-step", action="store_true")
     args = parser.parse_args()
+    if args.serial_after_step and not args.serial_frames:
+        parser.error("--serial-after-step requires --serial-frames")
+    if args.serial_settle < 0:
+        parser.error("--serial-settle must be nonnegative")
     if args.witness_reset_from and not args.witness:
         parser.error("--witness-reset-from requires --witness")
     run(*(getattr(args, name).resolve() for name in ("resources", "source", "workspace", "cli", "output")),
         args.joint, args.delta, args.calibration, args.check_streams, args.retransmit,
-        args.witness, args.witness_reset_from)
+        args.witness, args.witness_reset_from, args.serial_frames, args.serial_settle, args.task, args.serial_after_step)

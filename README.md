@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | 初始试点 | 两个 LIBERO-Goal 任务的示范逐步回放和 MJCF 资产导出 | [试点运行](#从源码运行) · [资产交付](ASSET_HANDOFF.md) |
 | 第二阶段 | 候选评测移除了对外部 robosuite 包的运行时依赖，使用 OrcaGym 随包控制器和 MuJoCo CPU。四套件 40 项任务各跑 2 个种子 | [接入方案](第二阶段接入方案.md) · [复现命令](stage2/README.md) · [双种子记录](stage2/四套件双种子记录.md) |
-| 第三阶段 | 80 条 CPU 回归、两个 OrcaLab 原生场景试点，以及无需 Euler SDK 的双相机离线快照核对 | [接入方案](第三阶段接入.md) · [实施与复现](stage3/README.md) · [交付审计](results/stage3/delivery-audit.json) |
+| 第三阶段 | 80 条 CPU 回归、两个 OrcaLab 原生场景试点，以及无需 Euler SDK 的双相机离线快照核对 | [接入方案](第三阶段接入.md) · [实施与复现](stage3/README.md) · [交付审计](results/stage3/delivery-audit.json) · [第 5–7 点验收](results/stage3/chapter3-audit.json) |
 | RoboCasa365 | 原版 OpenDrawer 用零动作完成一次仿真步，记录动作和观测接口 | [单步冒烟结果](results/robocasa/open-drawer-smoke.json) |
 
 正式 LIBERO 评测仍使用 MuJoCo，Euler 原生步进与原生双相机闭环待验收。第二阶段 CPU 为 34/80，第三阶段首次 CPU 回归为 33/80，两次有 79/80 条试次结局一致。统计和逐试次结果见 [第二阶段覆盖报告](results/stage2/standard-coverage.json)与[第三阶段 CPU 回归](results/stage3/cpu-regression.json)。原始轨迹、数据集、权重、安装包和完整资产包保存在外置资源盘。
